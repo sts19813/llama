@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+*.log
+
+
+llama2/models
+venv/
+*.gguf
+llama/models/
+finance.db
+
+# LLM binaries
+llama/
+llama2/
